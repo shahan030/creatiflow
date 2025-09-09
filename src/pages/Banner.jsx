@@ -29,7 +29,7 @@ const Banner = () => {
               </h1>
 
               <img
-                className="hidden md:block absolute -top-15 -left-6 w-26 lg:w-12 xl:w-40"
+                className="hidden md:block absolute -top-15 -left-6 w-20 lg:w-12 xl:w-20"
                 src={banner1}
                 alt="decor left"
               />

@@ -72,28 +72,29 @@ const Home = () => {
             </h1>
 
             <div className="hidden md:block">
-              <img
-                src={fullstack}
-                alt="fullstack"
-                className="absolute bottom-0 left-10 w-24 md:w-28 lg:w-32"
-              />
-            </div>
+  <img
+    src={fullstack}
+    alt="fullstack"
+    className="absolute bottom-0 left-10 w-24 md:w-28 lg:w-32"
+  />
+</div>
 
-            <div className="hidden md:block">
-              <img
-                src={Aa}
-                alt="Aa"
-                className="absolute top-10 left-1/2 -translate-x-1/2 w-16 md:w-20 lg:w-24"
-              />
-            </div>
+<div className="hidden md:block">
+  <img
+    src={Aa}
+    alt="Aa"
+    className="absolute top-10 left-1/2 -translate-x-1/2 w-16 md:w-20 lg:w-24"
+  />
+</div>
 
-            <div className="hidden md:block">
-              <img
-                src={agen}
-                alt="Agencies"
-                className="absolute bottom-6 right-10 w-28 md:w-32 lg:w-36"
-              />
-            </div>
+<div className="hidden md:block">
+  <img
+    src={agen}
+    alt="Agencies"
+    className="absolute bottom-6 right-10 w-28 md:w-32 lg:w-36"
+  />
+</div>
+
           </div>
         </div>
 
